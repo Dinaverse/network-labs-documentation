@@ -306,3 +306,7 @@ interface GigabitEthernet0/0
 ---
 
 *Network engineering fundamentals. Hands-on practice. Certification preparation. CTF methodology refinement.*
+
+## License
+
+See [LICENSING.md](LICENSING.md) for the exact licensing scope and exclusions.
