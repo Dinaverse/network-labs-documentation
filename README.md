@@ -248,7 +248,7 @@ interface GigabitEthernet0/0
 
 | Repository | Purpose |
 |------------|---------|
-| **[sovereign-ai-infrastructure](https://github.com/Dinaverse/sovereign-ai-infrastructure)** | Lab architecture |
+| **[sovereign-ai-infrastructure](https://github.com/Dinaverse/homelab-architecture-docs)** | Lab architecture |
 | **[proxmox-homelab-setup](https://github.com/Dinaverse/proxmox-homelab-setup)** | Physical infrastructure |
 | **[infrastructure-as-code-lab](https://github.com/Dinaverse/infrastructure-as-code-lab)** | Network automation |
 
@@ -299,8 +299,8 @@ interface GigabitEthernet0/0
 | Document | Purpose |
 |----------|---------|
 | **[Lab Guide](guides/)** | Detailed lab instructions |
-| **[Configuration Reference](configs/)** | CLI command reference |
-| **[Topology Diagrams](assets/diagrams/)** | Network visualizations |
+| **[Configuration Reference](guides/OSPF-Configuration-Guide.md)** | CLI command reference |
+| **[Topology Diagrams](labs/)** | Network visualizations |
 | **[CTF Writeups](ctf/)** | Challenge solutions |
 
 ---
